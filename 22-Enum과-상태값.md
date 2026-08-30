@@ -61,8 +61,8 @@
 
 ## 화면 상태 판단 기준
 
-| ID | 구 ID | 대상 | 판단식 |
-|---|---|---|---|
-| C-22-01 | FE D-6 | 라이브 파티 open | `enterableFrom <= now` |
-| C-22-02 | FE D-7 | 라이브 파티 ended | `liveEndAt <= now` |
-| C-22-03 | FE D-8 | 롤페 전용 open | `hostRollingPaperOpenAt <= now` |
+| ID | 대상 | 판단식 |
+|---|---|---|
+| C-22-01 | 라이브 파티 open | `enterableFrom <= now` |
+| C-22-02 | 라이브 파티 ended | `liveEndAt <= now` |
+| C-22-03 | 롤페 전용 open | `hostRollingPaperOpenAt <= now` |
