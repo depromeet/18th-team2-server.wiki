@@ -66,3 +66,8 @@
 | C-22-01 | 라이브 파티 open | `enterableFrom <= now` |
 | C-22-02 | 라이브 파티 ended | `liveEndAt <= now` |
 | C-22-03 | 롤페 전용 open | `hostRollingPaperOpenAt <= now` |
+
+## 변경 이력
+
+| 날짜 | ID | 변경 내용 | 사유 | 작성자 |
+|---|---|---|---|---|
